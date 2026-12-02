@@ -1,7 +1,6 @@
 class Cifp < Formula
   desc "Command-line client for Proxies.ai Hyperproxies"
   homepage "https://proxies.ai"
-  version "0.1.0"
   license "MIT"
 
   on_macos do
